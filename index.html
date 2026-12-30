@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shoe Store — Магазин обуви</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="#">SHOE<span>STORE</span></a>
+    <nav>
+      <a href="#catalog">Каталог</a>
+      <button id="favoritesBtn">♡ Избранное</button>
+      <button id="profileBtn">👤 Профиль</button>
+      <button id="cartBtn">🛒 Корзина <b id="count">0</b></button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <p class="eyebrow">NEW COLLECTION</p>
+      <h1>Твой стиль.<br>Твоя обувь.</h1>
+      <p>Открой коллекцию кроссовок и повседневной обуви.</p>
+      <a class="primary" href="#catalog">Смотреть каталог →</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=900"
+         alt="Красный кроссовок">
+  </section>
+
+  <main id="catalog">
+    <h2>Каталог обуви</h2>
+    <div class="filters">
+      <input id="search" placeholder="Поиск обуви...">
+      <select id="category">
+        <option value="">Все категории</option>
+        <option value="Кроссовки">Кроссовки</option>
+        <option value="Повседневная">Повседневная</option>
+      </select>
+      <select id="sort">
+        <option value="default">По умолчанию</option>
+        <option value="asc">Сначала дешевле</option>
+        <option value="desc">Сначала дороже</option>
+      </select>
+    </div>
+    <div id="products" class="grid"></div>
+  </main>
+
+  <dialog id="panel">
+    <div class="dialog-head">
+      <h2 id="panelTitle"></h2>
+      <button id="closeBtn" aria-label="Закрыть">✕</button>
+    </div>
+    <div id="panelBody"></div>
+  </dialog>
+
+  <footer>© Shoe Store</footer>
+</body>
+</html>
